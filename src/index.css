@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	line-height: 100%;
+}
+
+body {
+	background: linear-gradient(180deg, #eef1f4 0%, #e1e7ed 100%);
+	font-family: 'Inter', sans-serif;
+	color: #343a45;
+}
+
+.wrapper {
+	position: relative;
+	max-width: 2400px;
+	margin: 0 auto;
+	overflow-x: hidden;
+	background: #eef1f4;
+	color: #343a45;
+}
+
+.content_container {
+	max-width: 85%;
+	margin: 0 auto;
+	position: relative;
+	z-index: 2;
+	padding: 0 20px;
+}
+
+header {
+	backdrop-filter: blur(5px);
+	box-shadow: 0px 1px 1px 1px #ffffff26 inset;
+}
+
+.why_item-id {
+	border: 0.55px solid rgba(255, 255, 255, 0.34);
+	backdrop-filter: blur(10px);
+	width: 60px;
+	height: 60px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 20px;
+	font-weight: 600;
+	color: #eef1f4;
+	border-radius: 50%;
+	background: #6e745b9c;
+}
+
+@keyframes fadeIn {
+	to {
+		opacity: 1;
+	}
+}
+
+.service-description span {
+	font-weight: bold;
+	color: #343a45;
+}
+
+.service-description strong {
+	font-weight: 800;
+	color: #343a45;
+}
+
+.service-description p {
+	line-height: 1.6;
+	margin: 0.5rem 0;
+}
+
+.service-description ul {
+	list-style-type: disc;
+	padding-left: 1.5rem;
+	margin: 0.5rem 0;
+}
+
+.service-description li {
+	margin: 0.25rem 0;
+	line-height: 1.5;
+}
+
+@media (max-width: 1400px) {
+	.content_container {
+		max-width: 90%;
+	}
+}
+
+@media (max-width: 768px) {
+	.content_container {
+		max-width: 95%;
+	}
+
+	.why_item-id {
+		width: 45px;
+		height: 45px;
+		font-size: 18px;
+	}
+}
+
+@media (max-width: 639px) {
+	.content_container {
+		max-width: 100%;
+		padding: 0 20px;
+	}
+}
+
+.text_red {
+	text-shadow:
+		0px 0px 5px #ff0000,
+		0px 0px 10px #ff0000,
+		0px 0px 15px #ff0000;
+}
+
+.custom-scrollbar {
+	scrollbar-width: thin;
+	scrollbar-color: #6e745b #2e3328;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+	background: #e3e5df;
+	border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+	background: linear-gradient(180deg, #6e745b 0%, #2e3328 100%);
+	border-radius: 9999px;
+	border: 2px solid #e3e5df;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+	background: #2e3328;
+}

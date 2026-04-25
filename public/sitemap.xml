@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://handyman-prime.ca/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://handyman-prime.ca/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://handyman-prime.ca/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://handyman-prime.ca/"/>
+  </url>
+
+  <url>
+    <loc>https://handyman-prime.ca/imprint</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://handyman-prime.ca/imprint?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://handyman-prime.ca/imprint?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://handyman-prime.ca/imprint"/>
+  </url>
+
+  <url>
+    <loc>https://handyman-prime.ca/agb</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://handyman-prime.ca/agb?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://handyman-prime.ca/agb?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://handyman-prime.ca/agb"/>
+  </url>
+
+  <url>
+    <loc>https://handyman-prime.ca/data-protection</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://handyman-prime.ca/data-protection?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://handyman-prime.ca/data-protection?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://handyman-prime.ca/data-protection"/>
+  </url>
+
+</urlset>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<title>Request Received | Handyman Prime Calgary</title>
+		<meta
+			name="description"
+			content="Your request was received by Handyman Prime Calgary. We will contact you shortly."
+		/>
+		<meta
+			name="keywords"
+			content="request received, handyman calgary, furniture assembly calgary"
+		/>
+		<meta name="robots" content="noindex, follow" />
+
+		<meta property="og:type" content="website" />
+		<meta
+			property="og:url"
+			content="https://handyman-prime.ca/request-received/?lang=en"
+		/>
+		<meta
+			property="og:title"
+			content="Request Received | Handyman Prime Calgary"
+		/>
+		<meta
+			property="og:description"
+			content="Your request was received by Handyman Prime Calgary. We will contact you shortly."
+		/>
+		<meta property="og:locale" content="en_CA" />
+		<meta
+			property="og:image"
+			content="https://handyman-prime.ca/og-image.png"
+		/>
+		<meta property="og:site_name" content="Handyman Prime Calgary" />
+
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta
+			name="twitter:url"
+			content="https://handyman-prime.ca/request-received/?lang=en"
+		/>
+		<meta
+			name="twitter:title"
+			content="Request Received | Handyman Prime Calgary"
+		/>
+		<meta
+			name="twitter:description"
+			content="Your request was received by Handyman Prime Calgary. We will contact you shortly."
+		/>
+		<meta
+			name="twitter:image"
+			content="https://handyman-prime.ca/og-image.png"
+		/>
+
+		<link rel="canonical" href="https://handyman-prime.ca/request-received/" />
+		<link
+			rel="alternate"
+			hreflang="en"
+			href="https://handyman-prime.ca/request-received/?lang=en"
+		/>
+		<link
+			rel="alternate"
+			hreflang="fr"
+			href="https://handyman-prime.ca/request-received/?lang=fr"
+		/>
+		<link
+			rel="alternate"
+			hreflang="x-default"
+			href="https://handyman-prime.ca/request-received/"
+		/>
+
+		<style>
+			:root {
+				color-scheme: light;
+				--page-bg-1: #eef1f4;
+				--page-bg-2: #e1e7ed;
+				--text-main: #343a45;
+				--text-soft: #4f5663;
+				--accent: #6e745b;
+				--accent-strong: #2e3328;
+				--card-bg: rgba(255, 255, 255, 0.9);
+				--card-border: rgba(255, 255, 255, 0.7);
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				min-height: 100vh;
+				display: grid;
+				place-items: center;
+				font-family: 'Inter', sans-serif;
+				background: linear-gradient(
+					180deg,
+					var(--page-bg-1) 0%,
+					var(--page-bg-2) 100%
+				);
+				color: var(--text-main);
+				padding: 24px;
+				position: relative;
+				overflow: hidden;
+			}
+
+			body::before,
+			body::after {
+				content: '';
+				position: absolute;
+				border-radius: 999px;
+				filter: blur(10px);
+				z-index: 0;
+			}
+
+			body::before {
+				top: -120px;
+				left: -80px;
+				width: 320px;
+				height: 320px;
+				background: rgba(110, 116, 91, 0.22);
+			}
+
+			body::after {
+				bottom: -120px;
+				right: -120px;
+				width: 360px;
+				height: 360px;
+				background: rgba(46, 51, 40, 0.14);
+			}
+
+			.card {
+				position: relative;
+				z-index: 1;
+				width: min(620px, 100%);
+				background: var(--card-bg);
+				backdrop-filter: blur(8px);
+				border: 1px solid var(--card-border);
+				border-radius: 24px;
+				padding: 34px 30px;
+				text-align: center;
+				box-shadow:
+					0 18px 45px rgba(52, 58, 69, 0.14),
+					inset 0 1px 0 rgba(255, 255, 255, 0.8);
+				animation: cardIn 420ms ease-out;
+			}
+
+			.badge {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 64px;
+				height: 64px;
+				margin-bottom: 16px;
+				border-radius: 50%;
+				background: radial-gradient(
+					circle at 30% 30%,
+					#7f8768 0%,
+					var(--accent-strong) 80%
+				);
+				color: #eef1f4;
+				font-weight: 800;
+				font-size: 28px;
+			}
+
+			h1 {
+				margin: 0 0 12px;
+				font-size: clamp(30px, 4vw, 44px);
+				line-height: 1.05;
+				letter-spacing: -0.03em;
+			}
+
+			p {
+				margin: 0 auto 24px;
+				max-width: 46ch;
+				font-size: clamp(16px, 2vw, 19px);
+				line-height: 1.5;
+				color: var(--text-soft);
+			}
+
+			.back-button {
+				display: inline-block;
+				text-decoration: none;
+				background: linear-gradient(
+					180deg,
+					var(--accent) 0%,
+					var(--accent-strong) 100%
+				);
+				color: #eef1f4;
+				padding: 13px 22px;
+				border-radius: 12px;
+				font-weight: 700;
+				letter-spacing: 0.01em;
+				transition:
+					transform 180ms ease,
+					box-shadow 180ms ease;
+				box-shadow: 0 8px 20px rgba(46, 51, 40, 0.28);
+			}
+
+			.back-button:hover {
+				transform: translateY(-1px);
+				box-shadow: 0 12px 24px rgba(46, 51, 40, 0.34);
+			}
+
+			@keyframes cardIn {
+				from {
+					opacity: 0;
+					transform: translateY(16px) scale(0.98);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0) scale(1);
+				}
+			}
+
+			@media (max-width: 640px) {
+				.card {
+					padding: 26px 20px;
+					border-radius: 18px;
+				}
+
+				.badge {
+					width: 56px;
+					height: 56px;
+					font-size: 24px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<main class="card">
+			<div class="badge" aria-hidden="true">✓</div>
+			<h1 id="page-title">Request Received</h1>
+			<p id="page-message">
+				Thank you. We have received your request and will contact you shortly to
+				confirm the details.
+			</p>
+			<a class="back-button" href="/?lang=en" id="back-button"
+				>Back to homepage</a
+			>
+		</main>
+
+		<script>
+			(function () {
+				const pageUrl = new URL(window.location.href);
+
+				const translations = {
+					en: {
+						lang: 'en',
+						title: 'Request Received | Handyman Prime Calgary',
+						description:
+							'Your request was received by Handyman Prime Calgary. We will contact you shortly.',
+						keywords:
+							'request received, handyman calgary, furniture assembly calgary',
+						heading: 'Request Received',
+						message:
+							'Thank you. We have received your request and will contact you shortly to confirm the details.',
+						back: 'Back to homepage',
+						ogLocale: 'en_CA',
+					},
+					fr: {
+						lang: 'fr',
+						title: 'Demande recue | Handyman Prime Calgary',
+						description:
+							'Votre demande a bien ete recue par Handyman Prime Calgary. Nous vous contacterons sous peu.',
+						keywords:
+							'demande recue, homme a tout faire calgary, montage de meubles calgary',
+						heading: 'Demande recue',
+						message:
+							'Merci. Nous avons bien recu votre demande et nous vous contacterons rapidement pour confirmer les details.',
+						back: 'Retour a la page d accueil',
+						ogLocale: 'fr_CA',
+					},
+				};
+
+				let savedLanguage = '';
+				try {
+					savedLanguage =
+						localStorage.getItem('language') ||
+						localStorage.getItem('i18nextLng') ||
+						'';
+				} catch (error) {
+					savedLanguage = '';
+				}
+
+				const queryLanguage = (pageUrl.searchParams.get('lang') || '')
+					.slice(0, 2)
+					.toLowerCase();
+				const storedLanguage = savedLanguage.slice(0, 2).toLowerCase();
+
+				const language = translations[storedLanguage]
+					? storedLanguage
+					: translations[queryLanguage]
+						? queryLanguage
+						: 'en';
+
+				const text = translations[language];
+				const canonical = 'https://handyman-prime.ca/request-received/';
+				const localizedCanonical = `https://handyman-prime.ca/request-received/?lang=${language}`;
+
+				document.documentElement.lang = text.lang;
+				document.title = text.title;
+
+				const titleNode = document.getElementById('page-title');
+				const messageNode = document.getElementById('page-message');
+				const buttonNode = document.getElementById('back-button');
+
+				if (titleNode) {
+					titleNode.textContent = text.heading;
+				}
+
+				if (messageNode) {
+					messageNode.textContent = text.message;
+				}
+
+				if (buttonNode) {
+					buttonNode.textContent = text.back;
+					buttonNode.setAttribute('href', '/?lang=' + text.lang);
+				}
+
+				const setMeta = function (selector, content) {
+					const node = document.querySelector(selector);
+					if (node) {
+						node.setAttribute('content', content);
+					}
+				};
+
+				setMeta('meta[name="description"]', text.description);
+				setMeta('meta[name="keywords"]', text.keywords);
+				setMeta('meta[property="og:title"]', text.title);
+				setMeta('meta[property="og:description"]', text.description);
+				setMeta('meta[property="og:url"]', localizedCanonical);
+				setMeta('meta[property="og:locale"]', text.ogLocale);
+				setMeta('meta[name="twitter:title"]', text.title);
+				setMeta('meta[name="twitter:description"]', text.description);
+				setMeta('meta[name="twitter:url"]', localizedCanonical);
+
+				const canonicalNode = document.querySelector('link[rel="canonical"]');
+				if (canonicalNode) {
+					canonicalNode.setAttribute('href', canonical);
+				}
+
+				const schema = {
+					'@context': 'https://schema.org',
+					'@type': 'WebPage',
+					name: text.title,
+					description: text.description,
+					url: localizedCanonical,
+					inLanguage: text.lang,
+					isPartOf: {
+						'@type': 'WebSite',
+						name: 'Handyman Prime Calgary',
+						url: 'https://handyman-prime.ca/',
+					},
+				};
+
+				const schemaNode = document.createElement('script');
+				schemaNode.type = 'application/ld+json';
+				schemaNode.textContent = JSON.stringify(schema);
+				document.head.appendChild(schemaNode);
+			})();
+		</script>
+	</body>
+</html>
